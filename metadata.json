@@ -1,0 +1,6 @@
+{
+  "name": "اسلامی تعلیمات — مستند سوال و جواب اور مقابلہ نظام",
+  "description": "مستند اہلِ سنت والجماعت، قرآن و حدیث پر مبنی جامع اسلامی تعلیمی کتاب، ماسٹر سوال و جواب ڈیٹابیس اور مختصر ایم سی کیو مقابلہ نظام۔",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
